@@ -1,9 +1,5 @@
-# ==========================================
 # PROBLEMA 2 - MENÚ DE RESTAURANTE
-# ==========================================
-
 # MATRIZ
-# [Nombre, Categoría, Precio]
 
 productos = [
     ["Hamburguesa", "Comida", 25000],
